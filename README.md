@@ -6,7 +6,7 @@
 
 **📦 下载：[Releases v2.4](https://github.com/OatmeaILL/MaiBill/releases/tag/v2.4)**（含 `mai-bill-v2.4.apk`，允许「安装未知来源」后直接装）
 
-> ⚠️ 素材版权声明：本项目代码以 GPLv3 开源，但仓库内的若叶睦角色立绘 / Q 版图（`app/src/main/res/drawable-nodpi/mutsumi_*.png`、`mipmap-*/ic_launcher_*`）源自 BanG Dream! 官方素材，**版权归 Bushiroad / 绘森等权利方所有，仅供个人学习交流，切勿用于商业用途**。这部分内容不适用 GPLv3 授权。移除/替换这些素材不影响程序功能——`res/drawable/mutsumi_chibi.xml` 是自绘矢量兜底版。
+> ⚠️ 素材版权声明：本项目代码以 MITNC-1.0（MIT + No Claude）发布，但仓库内的若叶睦角色立绘 / Q 版图（`app/src/main/res/drawable-nodpi/mutsumi_*.png`、`mipmap-*/ic_launcher_*`）源自 BanG Dream! 官方素材，**版权归 Bushiroad / 绘森等权利方所有，仅供个人学习交流，切勿用于商业用途**。这部分内容不适用 MITNC-1.0 授权。移除/替换这些素材不影响程序功能——`res/drawable/mutsumi_chibi.xml` 是自绘矢量兜底版。
 
 ## 功能
 
@@ -101,7 +101,7 @@ MaiBill/
 ├── app/src/test/.../MoneyAndInputTest.kt   # 24 个单元测试
 ├── design/                        # 高保真设计稿（HTML，可交互）与预览图
 ├── 交接文档.md                     # 完整功能清单 / 设计系统 / 踩坑记录
-└── LICENSE                        # GPLv3
+└── LICENSE                        # MITNC-1.0
 ```
 
 ## 开发注意
@@ -111,4 +111,4 @@ MaiBill/
 
 ## License
 
-代码部分以 **[GPL v3.0](LICENSE)** 开源。角色素材版权归原作者所有，见上文声明。
+代码部分以 **[MITNC-1.0（MIT + No Claude）](LICENSE)** 发布。角色素材版权归原作者所有，见上文声明。
